@@ -27,8 +27,8 @@ def build_gemini_llm(model_name: Optional[str] = None, temperature: float = 0.2)
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     resolved_model = (
         model_name
-        or os.getenv("MODEL_NAME", "gemini/gemini-2.5-flash").strip()
-        or "gemini/gemini-2.5-flash"
+        or os.getenv("MODEL_NAME", "gemini/gemini-flash-lite-latest").strip()
+        or "gemini/gemini-flash-lite-latest"
     )
     if not resolved_model.startswith("gemini/"):
         resolved_model = f"gemini/{resolved_model}"
