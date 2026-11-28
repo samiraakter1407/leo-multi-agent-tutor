@@ -43,3 +43,13 @@ Student (Topic / HITL Note)
         │ passed / loop cap reached
         ▼
   Session Complete & Score Logged in Memory
+
+  ## Demo Walkthrough
+
+Watch the walkthrough of **Leo — Multi-Agent AI Tutor** on YouTube:
+
+[Leo — Multi-Agent AI Tutor Demo](https://youtu.be/r8tiKRChwwk)
+
+- **Architecture & Codebase:** Overview of the `agents/`, `config/`, `memory/`, and `models/` structure and sequential orchestration with Coordinator gatekeeping.
+- **Live Study Session:** Ambiguity handling, lesson generation via Explainer, and structured quiz generation via Quiz Master.
+- **Adaptive Features:** Human-in-the-loop (HITL) steering and re-teach loops triggered when quiz scores fall below `70%`.
