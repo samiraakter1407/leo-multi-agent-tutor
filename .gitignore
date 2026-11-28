@@ -1,0 +1,32 @@
+# Local secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Editors & OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
